@@ -32,9 +32,6 @@ métricas de detecção de danos. A validação em vídeo real está pendente.
 Não foram implementados Firebase, painel, geolocalização ou gravidade.
 Nenhum treinamento, commit ou push.
 
-Caminho real: `C:\Users\debor\Documents\ChatGPT\MPU - VIASENSE\MPU-VIASENSE`.
-O caminho direto `Documents\ChatGPT\MPU-VIASENSE` não existe nesta máquina.
-O Git está na pasta pai `MPU - VIASENSE`; não criar um repositório aninhado.
 
 ## Estrutura
 
