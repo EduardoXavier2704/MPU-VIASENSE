@@ -1,0 +1,14 @@
+DEMONSTRACAO VIASENSE - MODELO EXPERIMENTAL
+
+1. Instale Python e as dependencias conforme README principal.
+2. Execute: python demonstracao/preparar.py
+3. Configure Firebase com suas credenciais locais conforme README. Nenhuma credencial acompanha este pacote.
+4. Inicie o servidor e entre com sua conta.
+5. Para importar resultados, selecione demonstracao/deteccoes.json e confirme FPS constante.
+6. Para analisar novamente, use demonstracao/video_entrada.mp4.
+7. marcado.mp4 e o resultado pronto para reproducao, nao a entrada da analise.
+
+300 frames, 123 observacoes, 40 candidatos sujeitos a revisao. Sem GPS.
+Modelo YOLO11n experimental: mAP50 validacao 18,9%; nao aprovado para uso operacional.
+A inferencia usa CPU local e pode demorar.
+O Firestore e compartilhado pelo projeto Firebase; evite alterar decisoes durante demonstracoes sem necessidade.

@@ -1,0 +1,20 @@
+{
+  "task": "detect",
+  "classes": [
+    "buraco",
+    "rachadura_longitudinal",
+    "rachadura_transversal"
+  ],
+  "training_run": "/content/viasense/runs/viasense_yolo11n_50ep",
+  "dataset_version": "348b0b102bcc3f447353fc3b4d130b04e2d40db6e038bcf354134f4ad24ecef4",
+  "sha256": "316b3efe50c0587e4c6a0840c7e197ed854dcf467bb067b2e0b5df508c289307",
+  "status": "experimental_not_approved_for_production",
+  "validation_map50": 0.189,
+  "validation_map50_95": 0.0679,
+  "limitations": [
+    "Low recall and precision",
+    "No held-out test evaluation",
+    "Label review incomplete"
+  ],
+  "provenance_verification": "Training context dataset version matches recalculated preparation inventory hash."
+}

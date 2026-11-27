@@ -1,0 +1,2027 @@
+{
+  "schema_version": 1,
+  "run_id": "9527581c36074aa1af2358a375312869",
+  "created_at_utc": "2026-11-27T01:50:31.599727+00:00",
+  "source_video": {
+    "id": "f474d8bfa3574f60814032d4b3489ad8",
+    "name": "video-recife_trecho_10s_30fps.mp4",
+    "path": "videos/video-recife_trecho_10s_30fps.mp4",
+    "size_bytes": 33698534,
+    "fps": 30.0,
+    "width": 1280,
+    "height": 720,
+    "declared_frames": 300
+  },
+  "model": {
+    "implementation": "RoadDamageDetector",
+    "weights": "inteligencia_artificial/modelos/viasense.pt",
+    "classes": [
+      "buraco",
+      "rachadura_longitudinal",
+      "rachadura_transversal"
+    ],
+    "sha256": "316b3efe50c0587e4c6a0840c7e197ed854dcf467bb067b2e0b5df508c289307",
+    "training_run": "/content/viasense/runs/viasense_yolo11n_50ep",
+    "dataset_version": "348b0b102bcc3f447353fc3b4d130b04e2d40db6e038bcf354134f4ad24ecef4"
+  },
+  "inference": {
+    "confidence": 0.25,
+    "iou": 0.45,
+    "image_size": 640,
+    "device": "cpu",
+    "max_detections": 100
+  },
+  "semantics": {
+    "record_unit": "frame_detection_observation",
+    "frame_index_base": 0,
+    "bbox_format": "xyxy_pixels_original_frame",
+    "timestamp_basis": "frame_index / nominal_fps_estimate",
+    "unique_road_occurrences": null,
+    "audio_preserved": false,
+    "note": "Observações repetidas não equivalem a danos únicos; sem rastreamento/deduplicação."
+  },
+  "output_video": "marcado.mp4",
+  "detections": [
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:0",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 25,
+      "frame_number": 26,
+      "timestamp_seconds": 0.8333333333333334,
+      "class_id": 0,
+      "damage_type": "buraco",
+      "confidence": 0.3446159362792969,
+      "bbox_xyxy": [
+        330.95904541015625,
+        544.4490966796875,
+        433.07586669921875,
+        594.0325927734375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:1",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 26,
+      "frame_number": 27,
+      "timestamp_seconds": 0.8666666666666667,
+      "class_id": 0,
+      "damage_type": "buraco",
+      "confidence": 0.32918381690979004,
+      "bbox_xyxy": [
+        313.9610900878906,
+        544.5226440429688,
+        435.9583435058594,
+        602.1801147460938
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:2",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 27,
+      "frame_number": 28,
+      "timestamp_seconds": 0.9,
+      "class_id": 0,
+      "damage_type": "buraco",
+      "confidence": 0.3356839120388031,
+      "bbox_xyxy": [
+        300.88916015625,
+        554.197998046875,
+        422.6016845703125,
+        607.446533203125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:3",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 29,
+      "frame_number": 30,
+      "timestamp_seconds": 0.9666666666666667,
+      "class_id": 0,
+      "damage_type": "buraco",
+      "confidence": 0.3718518316745758,
+      "bbox_xyxy": [
+        286.8240966796875,
+        561.347412109375,
+        395.1026611328125,
+        621.213623046875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:4",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 31,
+      "frame_number": 32,
+      "timestamp_seconds": 1.0333333333333334,
+      "class_id": 0,
+      "damage_type": "buraco",
+      "confidence": 0.3091554641723633,
+      "bbox_xyxy": [
+        275.80718994140625,
+        571.668701171875,
+        380.40771484375,
+        625.375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:5",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 41,
+      "frame_number": 42,
+      "timestamp_seconds": 1.3666666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.31975486874580383,
+      "bbox_xyxy": [
+        639.2362060546875,
+        474.6640625,
+        675.18212890625,
+        551.404052734375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:6",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 44,
+      "frame_number": 45,
+      "timestamp_seconds": 1.4666666666666666,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.2586108446121216,
+      "bbox_xyxy": [
+        639.743408203125,
+        475.55218505859375,
+        733.6962890625,
+        587.5774536132812
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:7",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 46,
+      "frame_number": 47,
+      "timestamp_seconds": 1.5333333333333334,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.2568664848804474,
+      "bbox_xyxy": [
+        645.70361328125,
+        489.6702880859375,
+        744.57080078125,
+        606.1273193359375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:8",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 47,
+      "frame_number": 48,
+      "timestamp_seconds": 1.5666666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.25475847721099854,
+      "bbox_xyxy": [
+        644.9869995117188,
+        490.44696044921875,
+        749.2216186523438,
+        611.2120971679688
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:9",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 48,
+      "frame_number": 49,
+      "timestamp_seconds": 1.6,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3597220182418823,
+      "bbox_xyxy": [
+        643.3839721679688,
+        486.41827392578125,
+        754.3596801757812,
+        620.2417602539062
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:10",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 49,
+      "frame_number": 50,
+      "timestamp_seconds": 1.6333333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.362020879983902,
+      "bbox_xyxy": [
+        645.1028442382812,
+        486.4375915527344,
+        758.0375366210938,
+        624.8382568359375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:11",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 50,
+      "frame_number": 51,
+      "timestamp_seconds": 1.6666666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.48327019810676575,
+      "bbox_xyxy": [
+        646.2156372070312,
+        485.9329833984375,
+        759.7157592773438,
+        631.6416015625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:12",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 51,
+      "frame_number": 52,
+      "timestamp_seconds": 1.7,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4020799994468689,
+      "bbox_xyxy": [
+        646.7725830078125,
+        486.57086181640625,
+        766.1448974609375,
+        632.5930786132812
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:13",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 52,
+      "frame_number": 53,
+      "timestamp_seconds": 1.7333333333333334,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.28981736302375793,
+      "bbox_xyxy": [
+        647.6634521484375,
+        486.384765625,
+        768.4931640625,
+        631.6837158203125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:14",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 53,
+      "frame_number": 54,
+      "timestamp_seconds": 1.7666666666666666,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4449291229248047,
+      "bbox_xyxy": [
+        645.951904296875,
+        486.20123291015625,
+        772.39697265625,
+        638.4844360351562
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:15",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 54,
+      "frame_number": 55,
+      "timestamp_seconds": 1.8,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4076070785522461,
+      "bbox_xyxy": [
+        646.418701171875,
+        477.0555725097656,
+        699.852294921875,
+        599.3045654296875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:16",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 54,
+      "frame_number": 55,
+      "timestamp_seconds": 1.8,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.384990394115448,
+      "bbox_xyxy": [
+        646.935546875,
+        484.9024658203125,
+        746.06201171875,
+        635.621826171875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:17",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 55,
+      "frame_number": 56,
+      "timestamp_seconds": 1.8333333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3307771384716034,
+      "bbox_xyxy": [
+        647.18994140625,
+        475.98944091796875,
+        697.3809814453125,
+        593.1146850585938
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:18",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 56,
+      "frame_number": 57,
+      "timestamp_seconds": 1.8666666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4168470799922943,
+      "bbox_xyxy": [
+        647.9929809570312,
+        485.73577880859375,
+        729.7625122070312,
+        629.4015502929688
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:19",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 57,
+      "frame_number": 58,
+      "timestamp_seconds": 1.9,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4184347689151764,
+      "bbox_xyxy": [
+        648.7322998046875,
+        484.3731689453125,
+        730.9996337890625,
+        623.8258056640625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:20",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 58,
+      "frame_number": 59,
+      "timestamp_seconds": 1.9333333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3604114353656769,
+      "bbox_xyxy": [
+        648.599853515625,
+        482.9166259765625,
+        729.384521484375,
+        623.619384765625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:21",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 59,
+      "frame_number": 60,
+      "timestamp_seconds": 1.9666666666666666,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.46142369508743286,
+      "bbox_xyxy": [
+        649.266357421875,
+        479.4520568847656,
+        722.58544921875,
+        622.9390869140625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:22",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 60,
+      "frame_number": 61,
+      "timestamp_seconds": 2.0,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.43650054931640625,
+      "bbox_xyxy": [
+        646.865478515625,
+        470.741943359375,
+        720.076416015625,
+        613.135986328125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:23",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 61,
+      "frame_number": 62,
+      "timestamp_seconds": 2.033333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.44133755564689636,
+      "bbox_xyxy": [
+        647.08056640625,
+        482.339599609375,
+        737.141357421875,
+        615.390869140625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:24",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 62,
+      "frame_number": 63,
+      "timestamp_seconds": 2.066666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4752625823020935,
+      "bbox_xyxy": [
+        649.3634643554688,
+        483.35076904296875,
+        736.7262573242188,
+        614.6734008789062
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:25",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 63,
+      "frame_number": 64,
+      "timestamp_seconds": 2.1,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.5650821924209595,
+      "bbox_xyxy": [
+        650.1720581054688,
+        480.6956787109375,
+        731.0271606445312,
+        617.9798583984375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:26",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 64,
+      "frame_number": 65,
+      "timestamp_seconds": 2.1333333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.49205121397972107,
+      "bbox_xyxy": [
+        651.267578125,
+        478.63018798828125,
+        720.657470703125,
+        620.6942749023438
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:27",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 65,
+      "frame_number": 66,
+      "timestamp_seconds": 2.1666666666666665,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.46052438020706177,
+      "bbox_xyxy": [
+        650.3494873046875,
+        483.1498107910156,
+        737.0875244140625,
+        620.0511474609375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:28",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 66,
+      "frame_number": 67,
+      "timestamp_seconds": 2.2,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4232746660709381,
+      "bbox_xyxy": [
+        653.0904541015625,
+        483.7630615234375,
+        742.5513916015625,
+        620.1148681640625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:29",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 67,
+      "frame_number": 68,
+      "timestamp_seconds": 2.2333333333333334,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.26742619276046753,
+      "bbox_xyxy": [
+        656.0751953125,
+        483.8170471191406,
+        761.28857421875,
+        620.5347900390625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:30",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 68,
+      "frame_number": 69,
+      "timestamp_seconds": 2.2666666666666666,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3483222723007202,
+      "bbox_xyxy": [
+        653.3978271484375,
+        483.3831787109375,
+        717.8797607421875,
+        608.0006103515625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:31",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 68,
+      "frame_number": 69,
+      "timestamp_seconds": 2.2666666666666666,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.25519490242004395,
+      "bbox_xyxy": [
+        375.6048583984375,
+        473.4841613769531,
+        528.8494262695312,
+        614.454345703125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:32",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 69,
+      "frame_number": 70,
+      "timestamp_seconds": 2.3,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.41933637857437134,
+      "bbox_xyxy": [
+        654.3165893554688,
+        485.10076904296875,
+        716.4049682617188,
+        609.7877807617188
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:33",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 69,
+      "frame_number": 70,
+      "timestamp_seconds": 2.3,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.2940242886543274,
+      "bbox_xyxy": [
+        372.6712646484375,
+        473.5710754394531,
+        530.6263427734375,
+        616.286376953125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:34",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 70,
+      "frame_number": 71,
+      "timestamp_seconds": 2.3333333333333335,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.49819111824035645,
+      "bbox_xyxy": [
+        650.989013671875,
+        484.6123352050781,
+        713.8333740234375,
+        602.635498046875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:35",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 70,
+      "frame_number": 71,
+      "timestamp_seconds": 2.3333333333333335,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.2863732576370239,
+      "bbox_xyxy": [
+        375.43804931640625,
+        474.23577880859375,
+        529.7755126953125,
+        615.8786010742188
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:36",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 71,
+      "frame_number": 72,
+      "timestamp_seconds": 2.3666666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.46214330196380615,
+      "bbox_xyxy": [
+        655.0313720703125,
+        486.2221984863281,
+        717.0096435546875,
+        613.07861328125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:37",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 71,
+      "frame_number": 72,
+      "timestamp_seconds": 2.3666666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.27384984493255615,
+      "bbox_xyxy": [
+        372.6632080078125,
+        477.9637756347656,
+        536.7896728515625,
+        616.1888427734375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:38",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 72,
+      "frame_number": 73,
+      "timestamp_seconds": 2.4,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.41429972648620605,
+      "bbox_xyxy": [
+        652.7760009765625,
+        486.1703796386719,
+        714.9759521484375,
+        608.530029296875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:39",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 72,
+      "frame_number": 73,
+      "timestamp_seconds": 2.4,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.26308009028434753,
+      "bbox_xyxy": [
+        371.29571533203125,
+        477.32855224609375,
+        540.5758056640625,
+        614.9472045898438
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:40",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 73,
+      "frame_number": 74,
+      "timestamp_seconds": 2.433333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.43066591024398804,
+      "bbox_xyxy": [
+        650.982666015625,
+        485.8375549316406,
+        715.447021484375,
+        604.7144775390625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:41",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 74,
+      "frame_number": 75,
+      "timestamp_seconds": 2.466666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.5865688323974609,
+      "bbox_xyxy": [
+        647.2744140625,
+        485.81597900390625,
+        723.30859375,
+        607.3822631835938
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:42",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 75,
+      "frame_number": 76,
+      "timestamp_seconds": 2.5,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.5616966485977173,
+      "bbox_xyxy": [
+        647.142333984375,
+        485.3705749511719,
+        725.512939453125,
+        609.018798828125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:43",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 76,
+      "frame_number": 77,
+      "timestamp_seconds": 2.533333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4136132597923279,
+      "bbox_xyxy": [
+        648.7353515625,
+        485.9684143066406,
+        734.449951171875,
+        619.8714599609375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:44",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 77,
+      "frame_number": 78,
+      "timestamp_seconds": 2.566666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4393289387226105,
+      "bbox_xyxy": [
+        646.7611083984375,
+        484.63946533203125,
+        735.5523681640625,
+        622.4137573242188
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:45",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 78,
+      "frame_number": 79,
+      "timestamp_seconds": 2.6,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.40378931164741516,
+      "bbox_xyxy": [
+        649.0435791015625,
+        484.0682067871094,
+        730.6390380859375,
+        622.6317138671875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:46",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 78,
+      "frame_number": 79,
+      "timestamp_seconds": 2.6,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.276989609003067,
+      "bbox_xyxy": [
+        363.6500244140625,
+        473.62432861328125,
+        533.2531127929688,
+        619.3264770507812
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:47",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 79,
+      "frame_number": 80,
+      "timestamp_seconds": 2.6333333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4108084440231323,
+      "bbox_xyxy": [
+        644.8660888671875,
+        483.24755859375,
+        733.3494873046875,
+        620.595458984375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:48",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 79,
+      "frame_number": 80,
+      "timestamp_seconds": 2.6333333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.26909878849983215,
+      "bbox_xyxy": [
+        365.42974853515625,
+        474.401611328125,
+        532.0770263671875,
+        618.305908203125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:49",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 80,
+      "frame_number": 81,
+      "timestamp_seconds": 2.6666666666666665,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.33788347244262695,
+      "bbox_xyxy": [
+        644.73828125,
+        481.3941650390625,
+        736.415771484375,
+        618.3145751953125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:50",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 81,
+      "frame_number": 82,
+      "timestamp_seconds": 2.7,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.35005027055740356,
+      "bbox_xyxy": [
+        645.1849975585938,
+        483.18902587890625,
+        738.9061889648438,
+        618.6659545898438
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:51",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 82,
+      "frame_number": 83,
+      "timestamp_seconds": 2.7333333333333334,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.2770823538303375,
+      "bbox_xyxy": [
+        647.552490234375,
+        486.54620361328125,
+        741.591064453125,
+        621.2355346679688
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:52",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 83,
+      "frame_number": 84,
+      "timestamp_seconds": 2.7666666666666666,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.26577523350715637,
+      "bbox_xyxy": [
+        647.5867919921875,
+        488.1097412109375,
+        751.677978515625,
+        620.7835693359375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:53",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 84,
+      "frame_number": 85,
+      "timestamp_seconds": 2.8,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.31181615591049194,
+      "bbox_xyxy": [
+        648.193115234375,
+        487.513427734375,
+        745.401123046875,
+        622.50341796875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:54",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 85,
+      "frame_number": 86,
+      "timestamp_seconds": 2.8333333333333335,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4126829504966736,
+      "bbox_xyxy": [
+        647.426513671875,
+        487.0654296875,
+        753.010009765625,
+        626.4266357421875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:55",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 86,
+      "frame_number": 87,
+      "timestamp_seconds": 2.8666666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.29675525426864624,
+      "bbox_xyxy": [
+        650.1944580078125,
+        487.991455078125,
+        751.5750732421875,
+        628.9339599609375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:56",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 87,
+      "frame_number": 88,
+      "timestamp_seconds": 2.9,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3390434980392456,
+      "bbox_xyxy": [
+        651.7128295898438,
+        488.0269775390625,
+        733.0374145507812,
+        626.9053955078125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:57",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 88,
+      "frame_number": 89,
+      "timestamp_seconds": 2.933333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.34475091099739075,
+      "bbox_xyxy": [
+        651.6248779296875,
+        487.03717041015625,
+        736.4632568359375,
+        624.5480346679688
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:58",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 89,
+      "frame_number": 90,
+      "timestamp_seconds": 2.966666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3713178336620331,
+      "bbox_xyxy": [
+        651.7557373046875,
+        485.6026611328125,
+        738.30712890625,
+        621.9649658203125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:59",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 90,
+      "frame_number": 91,
+      "timestamp_seconds": 3.0,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.347493976354599,
+      "bbox_xyxy": [
+        646.1380004882812,
+        486.8524475097656,
+        772.2321166992188,
+        619.3712158203125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:60",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 91,
+      "frame_number": 92,
+      "timestamp_seconds": 3.033333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3684970438480377,
+      "bbox_xyxy": [
+        648.6168823242188,
+        486.18011474609375,
+        749.5686645507812,
+        620.3269653320312
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:61",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 93,
+      "frame_number": 94,
+      "timestamp_seconds": 3.1,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3507503271102905,
+      "bbox_xyxy": [
+        638.2835693359375,
+        474.314697265625,
+        710.7821044921875,
+        612.710693359375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:62",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 94,
+      "frame_number": 95,
+      "timestamp_seconds": 3.1333333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.35671281814575195,
+      "bbox_xyxy": [
+        646.02685546875,
+        484.05255126953125,
+        738.5355224609375,
+        617.9594116210938
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:63",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 95,
+      "frame_number": 96,
+      "timestamp_seconds": 3.1666666666666665,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.39606133103370667,
+      "bbox_xyxy": [
+        645.9039306640625,
+        486.4725341796875,
+        743.3599853515625,
+        619.637451171875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:64",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 96,
+      "frame_number": 97,
+      "timestamp_seconds": 3.2,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.39481112360954285,
+      "bbox_xyxy": [
+        638.81982421875,
+        480.6886901855469,
+        713.8199462890625,
+        609.69482421875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:65",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 96,
+      "frame_number": 97,
+      "timestamp_seconds": 3.2,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.2731897234916687,
+      "bbox_xyxy": [
+        639.4744262695312,
+        477.6063537597656,
+        680.0086059570312,
+        552.7684326171875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:66",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 97,
+      "frame_number": 98,
+      "timestamp_seconds": 3.2333333333333334,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3708192706108093,
+      "bbox_xyxy": [
+        640.5728759765625,
+        482.6778564453125,
+        724.4295654296875,
+        617.9642333984375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:67",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 98,
+      "frame_number": 99,
+      "timestamp_seconds": 3.2666666666666666,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4744701683521271,
+      "bbox_xyxy": [
+        641.7017822265625,
+        481.195068359375,
+        720.55126953125,
+        614.36083984375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:68",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 99,
+      "frame_number": 100,
+      "timestamp_seconds": 3.3,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4972357749938965,
+      "bbox_xyxy": [
+        645.2275390625,
+        485.8248596191406,
+        720.806396484375,
+        618.3280029296875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:69",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 100,
+      "frame_number": 101,
+      "timestamp_seconds": 3.3333333333333335,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.49008429050445557,
+      "bbox_xyxy": [
+        643.9266357421875,
+        484.7156066894531,
+        718.1571044921875,
+        612.7724609375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:70",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 101,
+      "frame_number": 102,
+      "timestamp_seconds": 3.3666666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.42693889141082764,
+      "bbox_xyxy": [
+        650.2620849609375,
+        491.458251953125,
+        724.8236083984375,
+        621.958984375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:71",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 102,
+      "frame_number": 103,
+      "timestamp_seconds": 3.4,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.48880958557128906,
+      "bbox_xyxy": [
+        651.543701171875,
+        494.0262451171875,
+        725.2747802734375,
+        623.6600341796875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:72",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 102,
+      "frame_number": 103,
+      "timestamp_seconds": 3.4,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3074969947338104,
+      "bbox_xyxy": [
+        590.8846435546875,
+        490.627685546875,
+        625.5023193359375,
+        618.6402587890625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:73",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 102,
+      "frame_number": 103,
+      "timestamp_seconds": 3.4,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.2606485188007355,
+      "bbox_xyxy": [
+        679.0869140625,
+        500.627685546875,
+        778.6356201171875,
+        604.769287109375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:74",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 103,
+      "frame_number": 104,
+      "timestamp_seconds": 3.433333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.42085909843444824,
+      "bbox_xyxy": [
+        651.9368286132812,
+        494.564208984375,
+        724.9811401367188,
+        624.10888671875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:75",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 104,
+      "frame_number": 105,
+      "timestamp_seconds": 3.466666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.38035687804222107,
+      "bbox_xyxy": [
+        647.8165283203125,
+        490.122314453125,
+        701.3831787109375,
+        600.0517578125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:76",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 104,
+      "frame_number": 105,
+      "timestamp_seconds": 3.466666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.29453808069229126,
+      "bbox_xyxy": [
+        588.4404296875,
+        493.26715087890625,
+        624.38916015625,
+        619.9371948242188
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:77",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 105,
+      "frame_number": 106,
+      "timestamp_seconds": 3.5,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.37247365713119507,
+      "bbox_xyxy": [
+        651.4188842773438,
+        493.7122802734375,
+        716.6668090820312,
+        622.5411376953125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:78",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 105,
+      "frame_number": 106,
+      "timestamp_seconds": 3.5,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.25126364827156067,
+      "bbox_xyxy": [
+        589.55078125,
+        495.7196044921875,
+        625.744384765625,
+        630.6138916015625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:79",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 105,
+      "frame_number": 106,
+      "timestamp_seconds": 3.5,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.25070884823799133,
+      "bbox_xyxy": [
+        684.169677734375,
+        507.37591552734375,
+        794.957763671875,
+        615.8703002929688
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:80",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 106,
+      "frame_number": 107,
+      "timestamp_seconds": 3.533333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.44569700956344604,
+      "bbox_xyxy": [
+        645.150146484375,
+        488.4228515625,
+        711.8046875,
+        612.5643310546875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:81",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 106,
+      "frame_number": 107,
+      "timestamp_seconds": 3.533333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.2898266911506653,
+      "bbox_xyxy": [
+        690.7996826171875,
+        511.1761474609375,
+        797.666259765625,
+        613.7716064453125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:82",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 107,
+      "frame_number": 108,
+      "timestamp_seconds": 3.566666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3787125051021576,
+      "bbox_xyxy": [
+        651.635986328125,
+        495.609619140625,
+        719.314208984375,
+        618.870849609375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:83",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 107,
+      "frame_number": 108,
+      "timestamp_seconds": 3.566666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3288000226020813,
+      "bbox_xyxy": [
+        646.5819091796875,
+        498.49560546875,
+        804.1470947265625,
+        621.4609375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:84",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 108,
+      "frame_number": 109,
+      "timestamp_seconds": 3.6,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.29106664657592773,
+      "bbox_xyxy": [
+        690.9674682617188,
+        515.9195556640625,
+        810.2274780273438,
+        618.8397216796875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:85",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 108,
+      "frame_number": 109,
+      "timestamp_seconds": 3.6,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.2748103141784668,
+      "bbox_xyxy": [
+        588.3761596679688,
+        501.2550048828125,
+        628.2964477539062,
+        629.4808349609375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:86",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 108,
+      "frame_number": 109,
+      "timestamp_seconds": 3.6,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.2620947062969208,
+      "bbox_xyxy": [
+        646.2631225585938,
+        489.0555419921875,
+        700.5346069335938,
+        614.50634765625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:87",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 109,
+      "frame_number": 110,
+      "timestamp_seconds": 3.6333333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3838275969028473,
+      "bbox_xyxy": [
+        655.1778564453125,
+        497.7618408203125,
+        716.7122802734375,
+        622.2652587890625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:88",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 109,
+      "frame_number": 110,
+      "timestamp_seconds": 3.6333333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.2701050639152527,
+      "bbox_xyxy": [
+        589.624755859375,
+        505.807861328125,
+        627.36767578125,
+        629.881591796875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:89",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 110,
+      "frame_number": 111,
+      "timestamp_seconds": 3.6666666666666665,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4028054177761078,
+      "bbox_xyxy": [
+        654.1749267578125,
+        499.333984375,
+        715.557861328125,
+        621.693603515625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:90",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 110,
+      "frame_number": 111,
+      "timestamp_seconds": 3.6666666666666665,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.322744220495224,
+      "bbox_xyxy": [
+        697.186767578125,
+        522.9456787109375,
+        823.447265625,
+        629.5284423828125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:91",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 110,
+      "frame_number": 111,
+      "timestamp_seconds": 3.6666666666666665,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.2602132558822632,
+      "bbox_xyxy": [
+        589.2974853515625,
+        510.8826904296875,
+        627.9925537109375,
+        630.9468994140625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:92",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 111,
+      "frame_number": 112,
+      "timestamp_seconds": 3.7,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3463181257247925,
+      "bbox_xyxy": [
+        707.1851806640625,
+        529.38525390625,
+        822.6168212890625,
+        632.96923828125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:93",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 111,
+      "frame_number": 112,
+      "timestamp_seconds": 3.7,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.33981573581695557,
+      "bbox_xyxy": [
+        646.4251098632812,
+        491.1640625,
+        714.3782348632812,
+        621.359375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:94",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 111,
+      "frame_number": 112,
+      "timestamp_seconds": 3.7,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.2510372996330261,
+      "bbox_xyxy": [
+        590.307861328125,
+        514.3665161132812,
+        631.2884521484375,
+        631.1638793945312
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:95",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 112,
+      "frame_number": 113,
+      "timestamp_seconds": 3.7333333333333334,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.37707987427711487,
+      "bbox_xyxy": [
+        712.6849975585938,
+        530.60009765625,
+        814.1773071289062,
+        629.804931640625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:96",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 112,
+      "frame_number": 113,
+      "timestamp_seconds": 3.7333333333333334,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.31461724638938904,
+      "bbox_xyxy": [
+        652.786865234375,
+        497.7471923828125,
+        718.400634765625,
+        618.5843505859375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:97",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 113,
+      "frame_number": 114,
+      "timestamp_seconds": 3.7666666666666666,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.45628082752227783,
+      "bbox_xyxy": [
+        653.08935546875,
+        497.627685546875,
+        720.32275390625,
+        626.61572265625
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:98",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 113,
+      "frame_number": 114,
+      "timestamp_seconds": 3.7666666666666666,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3171605169773102,
+      "bbox_xyxy": [
+        714.848388671875,
+        533.9747924804688,
+        814.666748046875,
+        630.2686157226562
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:99",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 114,
+      "frame_number": 115,
+      "timestamp_seconds": 3.8,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.40989500284194946,
+      "bbox_xyxy": [
+        657.7391357421875,
+        512.7108154296875,
+        724.298828125,
+        628.4024658203125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:100",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 114,
+      "frame_number": 115,
+      "timestamp_seconds": 3.8,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.29414090514183044,
+      "bbox_xyxy": [
+        715.473876953125,
+        538.85546875,
+        818.4013671875,
+        629.040283203125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:101",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 115,
+      "frame_number": 116,
+      "timestamp_seconds": 3.8333333333333335,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4596516788005829,
+      "bbox_xyxy": [
+        652.2864990234375,
+        500.971923828125,
+        720.2137451171875,
+        635.164794921875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:102",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 115,
+      "frame_number": 116,
+      "timestamp_seconds": 3.8333333333333335,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.25170040130615234,
+      "bbox_xyxy": [
+        722.364013671875,
+        547.9320678710938,
+        819.922607421875,
+        632.5692749023438
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:103",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 116,
+      "frame_number": 117,
+      "timestamp_seconds": 3.8666666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3985626995563507,
+      "bbox_xyxy": [
+        662.7523193359375,
+        517.5911254882812,
+        727.2427978515625,
+        631.6978149414062
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:104",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 117,
+      "frame_number": 118,
+      "timestamp_seconds": 3.9,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.40607303380966187,
+      "bbox_xyxy": [
+        654.902099609375,
+        499.05621337890625,
+        721.307373046875,
+        629.8501586914062
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:105",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 118,
+      "frame_number": 119,
+      "timestamp_seconds": 3.933333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.33639875054359436,
+      "bbox_xyxy": [
+        675.4609375,
+        542.3759765625,
+        724.009765625,
+        638.786376953125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:106",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 118,
+      "frame_number": 119,
+      "timestamp_seconds": 3.933333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3311334550380707,
+      "bbox_xyxy": [
+        655.5315551757812,
+        493.6768798828125,
+        726.4539184570312,
+        632.460205078125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:107",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 119,
+      "frame_number": 120,
+      "timestamp_seconds": 3.966666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.40186095237731934,
+      "bbox_xyxy": [
+        678.7435302734375,
+        551.3336791992188,
+        729.2100830078125,
+        639.3627319335938
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:108",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 120,
+      "frame_number": 121,
+      "timestamp_seconds": 4.0,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3029898405075073,
+      "bbox_xyxy": [
+        650.550048828125,
+        492.588134765625,
+        726.8272705078125,
+        631.42919921875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:109",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 122,
+      "frame_number": 123,
+      "timestamp_seconds": 4.066666666666666,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.25155359506607056,
+      "bbox_xyxy": [
+        676.1966552734375,
+        544.215087890625,
+        732.694580078125,
+        633.6953125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:110",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 136,
+      "frame_number": 137,
+      "timestamp_seconds": 4.533333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4138920307159424,
+      "bbox_xyxy": [
+        652.3621826171875,
+        501.1162109375,
+        714.9512939453125,
+        618.360107421875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:111",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 137,
+      "frame_number": 138,
+      "timestamp_seconds": 4.566666666666666,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.38840433955192566,
+      "bbox_xyxy": [
+        648.2059326171875,
+        495.182861328125,
+        703.7913818359375,
+        618.094970703125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:112",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 138,
+      "frame_number": 139,
+      "timestamp_seconds": 4.6,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.39539021253585815,
+      "bbox_xyxy": [
+        646.5321044921875,
+        492.1214599609375,
+        700.6553955078125,
+        618.4073486328125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:113",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 139,
+      "frame_number": 140,
+      "timestamp_seconds": 4.633333333333334,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4498790204524994,
+      "bbox_xyxy": [
+        644.7935791015625,
+        492.35443115234375,
+        698.9000244140625,
+        608.2890014648438
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:114",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 140,
+      "frame_number": 141,
+      "timestamp_seconds": 4.666666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4787168502807617,
+      "bbox_xyxy": [
+        643.009033203125,
+        491.1383056640625,
+        715.1806640625,
+        615.4014892578125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:115",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 141,
+      "frame_number": 142,
+      "timestamp_seconds": 4.7,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.49716928601264954,
+      "bbox_xyxy": [
+        642.0272216796875,
+        490.48614501953125,
+        716.7449951171875,
+        621.3486938476562
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:116",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 142,
+      "frame_number": 143,
+      "timestamp_seconds": 4.733333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.4942786693572998,
+      "bbox_xyxy": [
+        652.28466796875,
+        500.7352294921875,
+        716.0516357421875,
+        627.0506591796875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:117",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 143,
+      "frame_number": 144,
+      "timestamp_seconds": 4.766666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.5063577890396118,
+      "bbox_xyxy": [
+        651.69873046875,
+        501.30419921875,
+        718.8055419921875,
+        629.1748046875
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:118",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 144,
+      "frame_number": 145,
+      "timestamp_seconds": 4.8,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.47336214780807495,
+      "bbox_xyxy": [
+        656.050048828125,
+        509.26287841796875,
+        723.802978515625,
+        632.2759399414062
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:119",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 145,
+      "frame_number": 146,
+      "timestamp_seconds": 4.833333333333333,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.3529210090637207,
+      "bbox_xyxy": [
+        639.70751953125,
+        482.6624755859375,
+        724.761962890625,
+        626.8497314453125
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:120",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 147,
+      "frame_number": 148,
+      "timestamp_seconds": 4.9,
+      "class_id": 0,
+      "damage_type": "buraco",
+      "confidence": 0.28306281566619873,
+      "bbox_xyxy": [
+        457.97650146484375,
+        546.9794921875,
+        564.008544921875,
+        620.1005859375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:121",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 148,
+      "frame_number": 149,
+      "timestamp_seconds": 4.933333333333334,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.25938495993614197,
+      "bbox_xyxy": [
+        652.04736328125,
+        488.7745361328125,
+        715.072265625,
+        622.4720458984375
+      ]
+    },
+    {
+      "detection_id": "9527581c36074aa1af2358a375312869:122",
+      "video_id": "f474d8bfa3574f60814032d4b3489ad8",
+      "frame_index": 299,
+      "frame_number": 300,
+      "timestamp_seconds": 9.966666666666667,
+      "class_id": 1,
+      "damage_type": "rachadura_longitudinal",
+      "confidence": 0.32222265005111694,
+      "bbox_xyxy": [
+        342.09228515625,
+        531.2813720703125,
+        463.21240234375,
+        641.2967529296875
+      ]
+    }
+  ],
+  "summary": {
+    "status": "completed",
+    "frames_processed": 300,
+    "detection_observations": 123,
+    "observations_by_class": {
+      "buraco": 6,
+      "rachadura_longitudinal": 117,
+      "rachadura_transversal": 0
+    },
+    "unique_road_occurrences": null,
+    "input_integrity": "basic_decode_and_declared_frame_count_check",
+    "input_frame_count_verified": true
+  }
+}

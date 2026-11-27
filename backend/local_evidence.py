@@ -36,7 +36,12 @@ def occurrence_image(record, root):
     source = report['source_video']
     video = Path(source['path']).resolve()
     if not video.is_relative_to(videos) or not video.is_file():
-        raise FileNotFoundError('Vídeo de origem indisponível na pasta videos.')
+        name=source.get('name','')
+        if not name or '/' in name or '\\' in name:
+            raise FileNotFoundError('Nome de vídeo inválido.')
+        video=(videos/name).resolve()
+        if not video.is_relative_to(videos) or not video.is_file():
+            raise FileNotFoundError('Vídeo de origem indisponível na pasta videos.')
     if video.stat().st_size != source['size_bytes']:
         raise ValueError('Vídeo alterado desde o processamento.')
     capture = cv2.VideoCapture(str(video))
