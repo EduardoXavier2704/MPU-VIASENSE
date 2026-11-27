@@ -1,0 +1,22 @@
+{
+  "python": "3.12.0",
+  "executable": "C:\\Users\\debor\\Documents\\ChatGPT\\MPU - VIASENSE\\MPU-VIASENSE\\.venv\\Scripts\\python.exe",
+  "isolated": true,
+  "versions": {
+    "ultralytics": "8.4.211",
+    "opencv-python": "4.14.0.94",
+    "torch": "2.9.1+cpu",
+    "torchvision": "0.24.1+cpu",
+    "numpy": "2.5.4",
+    "PyYAML": "6.0.3"
+  },
+  "cuda_available": false,
+  "torch_cuda_build": null,
+  "tensor_cpu": "OK",
+  "torchvision_nms": "OK",
+  "opencv_png_roundtrip": "OK",
+  "yolo_import": "YOLO",
+  "data_yaml_paths": "OK",
+  "trained_model_present": false,
+  "real_damage_inference_tested": false
+}

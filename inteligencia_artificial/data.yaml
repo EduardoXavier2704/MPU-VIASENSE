@@ -1,0 +1,8 @@
+# Sem 'path': os caminhos são relativos à pasta deste YAML.
+train: datasets/viasense/images/train
+val: datasets/viasense/images/val
+test: datasets/viasense/images/test
+names:
+  0: buraco
+  1: rachadura_longitudinal
+  2: rachadura_transversal

@@ -1,0 +1,21 @@
+# PROPOSTA PARA REVISÃO. Nenhum treinamento autorizado/executado.
+# Exige dados convertidos, splits auditados e aprovação expressa.
+model: yolo11n.pt
+data: inteligencia_artificial/datasets/viasense_v1/data.yaml
+epochs: 50
+imgsz: 640
+batch: 2
+device: cpu
+workers: 0
+seed: 42
+deterministic: true
+pretrained: true
+project: resultados/treinamento
+name: viasense_baseline
+cache: false
+amp: false
+patience: 10
+save: true
+exist_ok: false
+# Peso genérico somente como inicialização de transfer learning FUTURA.
+# Não é um detector de danos pronto. Ajustar batch/épocas/hardware antes de usar.

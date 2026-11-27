@@ -1,0 +1,46 @@
+{
+  "title": "RDD2022 - The multi-national Road Damage Dataset released through CRDDC'2022",
+  "doi": "10.6084/m9.figshare.21431547.v1",
+  "url": "https://api.figshare.com/v2/articles/21431547",
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "version": 1,
+  "files": [
+    {
+      "name": "RDD2022_released_through_CRDDC2022.zip",
+      "size": 13264172619,
+      "download_url": "https://ndownloader.figshare.com/files/38030910",
+      "computed_md5": "b62bd51d2ffcfaa76c60f234f0cc2bb3",
+      "supplied_md5": "b62bd51d2ffcfaa76c60f234f0cc2bb3"
+    },
+    {
+      "name": "Directory_Structure_CRDDC_RDD2022.txt",
+      "size": 1161,
+      "download_url": "https://ndownloader.figshare.com/files/38030823",
+      "computed_md5": "96dadd450b1122b9c798fac54207ea04",
+      "supplied_md5": "96dadd450b1122b9c798fac54207ea04"
+    },
+    {
+      "name": "File_List_CRDDC_RDD2022.txt",
+      "size": 3250534,
+      "download_url": "https://ndownloader.figshare.com/files/38030826",
+      "computed_md5": "08993a6e2bca4a841c2f37b526e52d96",
+      "supplied_md5": "08993a6e2bca4a841c2f37b526e52d96"
+    },
+    {
+      "name": "label_map.pbtxt",
+      "size": 127,
+      "download_url": "https://ndownloader.figshare.com/files/38030820",
+      "computed_md5": "1c2f8cabf4217798538989ebe203db2e",
+      "supplied_md5": "1c2f8cabf4217798538989ebe203db2e"
+    }
+  ],
+  "archive_head": {
+    "status": 200,
+    "content_length": "13264172619"
+  },
+  "archive_downloaded": false
+}

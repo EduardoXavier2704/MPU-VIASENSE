@@ -1,0 +1,8 @@
+# Dependências de IA das Etapas 2 e 3 (sem novas bibliotecas na Etapa 3).
+# Instalar torch/torchvision CPU primeiro (README).
+-r inteligencia_artificial/requirements.txt
+
+# Dependências futuras de backend; não instalar serviços nas Etapas 2 e 3.
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+firebase-admin>=6.5,<8
